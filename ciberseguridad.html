@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es" data-nav="b" data-btn="a">
+<head>
+<meta charset="utf-8"><script>try{var t=localStorage.getItem("rr-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t;try{var pc=JSON.parse(localStorage.getItem("rr-cfg")||"null");if(pc&&/^[a-k]$/i.test(pc.palette||""))document.documentElement.setAttribute("data-palette",pc.palette.toLowerCase())}catch(e){}if(sessionStorage.getItem("pt")){sessionStorage.removeItem("pt");document.documentElement.classList.add("pt-cover","pt-arr")}}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tablero de ciberseguridad para el sector público · Rubén Ramos</title>
+<meta name="description" content="Iniciativa propuesta: tablero de postura de seguridad para entidades públicas, con demostración interactiva con datos de ejemplo.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PE">
+<meta property="og:title" content="Tablero de ciberseguridad para el sector público · Rubén Ramos">
+<meta property="og:description" content="Iniciativa propuesta: tablero de postura de seguridad para entidades públicas, con demostración interactiva con datos de ejemplo.">
+<meta property="og:image" content="og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/inner.css">
+<script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0B2A4A"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rubén Ramos"></head>
+<body>
+<div class="prog" id="prog"></div>
+<nav class="top"><div class="wrap"><a class="brand" href="index.html"><img class="bm" src="logo.svg" alt="" width="34" height="34"><span class="bt"><img class="bw" src="marca-nombre.svg" alt="Rubén Ramos" width="102" height="40"><span class="role">Especialista en transformación digital e IA</span></span></a><ul><li><a href="index.html#servicios">Servicios</a></li><li><a href="index.html#rubros">Rubros</a></li><li><a href="index.html#trabajo">Cómo trabajo</a></li><li><a href="problemas.html">Cómo pienso</a></li><li><a href="index.html#trayectoria">Trayectoria</a></li><li><a href="alianzas.html">Alianzas</a></li></ul><a class="btn" href="index.html#contacto" data-track="nav_conversemos">Conversemos</a></div></nav>
+<main>
+<section class="ph">
+  <div class="wrap">
+    <a class="crumb" href="problemas.html">← Cómo pienso</a>
+    <h1>De descubrir la brecha cuando ya hubo un incidente, <span class="hl">a ver y cerrar los riesgos antes</span></h1>
+    <p class="lede">Tablero de postura de seguridad para entidades públicas: qué activos tienes, qué riesgos abiertos hay y qué corregir primero.</p>
+    <ul class="feat">
+      <li>Una vista única del riesgo, comprensible para quien decide</li>
+      <li>Prioridades claras: primero lo que más expone a la entidad</li>
+      <li>Alertas ordenadas con ayuda de IA, y cada decisión la toma una persona</li>
+    </ul>
+    <p class="note-demo">Iniciativa propuesta. La demostración usa una entidad ficticia y riesgos inventados.</p>
+  </div>
+</section>
+<section class="white" style="padding:3.6rem 0">
+  <div class="wrap">
+    <div class="demo">
+      <div class="demo-h"><span>Entidad Demo · postura de seguridad</span><span class="badge">Demostración · datos de ejemplo</span></div>
+      <div class="demo-c">
+        <div>
+          <div class="score" id="score">0</div>
+          <div id="level" style="font-weight:600"></div>
+          <div class="meter"><i id="meter"></i></div>
+          <div class="ctl"><label>Mostrar <select id="flt" aria-label="Filtrar por severidad" style="width:auto"><option value="">Todos los riesgos</option><option>Crítica</option><option>Alta</option><option>Media</option><option>Baja</option></select></label><span id="open" style="font-size:.92rem;color:var(--muted)"></span></div>
+          <ul class="list" id="risks"></ul>
+        </div>
+        <div>
+          <div class="panel"><b>Alertas priorizadas por IA</b><span style="font-size:.95rem">La IA ordena por riesgo. Tú decides qué hacer.</span></div>
+          <ul class="list" id="alerts"></ul>
+          <div class="log" id="log" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section style="padding:3rem 0 4.5rem">
+  <div class="wrap">
+    <h2>Garantías y <span class="hb">próximo paso</span></h2>
+<div class="det">
+<details open><summary>Garantías y límites</summary><div><ul><li>La IA prioriza alertas; un analista revisa y decide</li><li>Ninguna acción de bloqueo se ejecuta sin aprobación humana</li><li>Todo queda registrado: qué se sugirió, quién decidió y cuándo</li><li>No se publican vulnerabilidades reales de ninguna entidad</li></ul></div></details>
+<details><summary>Cómo empezar</summary><div><p>Empezamos con una conversación de 30 minutos para ver si encaja. Después armo una demostración con lo que tú necesitas y, si funciona, pasamos a un piloto acotado, con alcance y acuerdos por escrito.</p></div></details>
+</div>
+  </div>
+</section>
+<section class="contact" style="padding:4.5rem 0">
+  <div class="wrap" style="grid-template-columns:1fr;gap:1.2rem">
+    <h2>¿Te hace falta <span class="hb">algo así</span> en tu organización?</h2>
+    <p class="lede">Lo construyo contigo. Empezamos con una demostración hecha a tu medida y, si funciona, pasamos a un piloto acotado.</p>
+    <div style="display:flex;gap:.9rem;flex-wrap:wrap;margin-top:.6rem">
+      <a class="btn" data-agenda data-track="agendar_demo" style="background:var(--sun);border-color:var(--sun);color:var(--ink)" href="index.html#contacto">Hablemos 30 minutos</a>
+      <a class="btn ghost lnk-m" style="color:#fff;border-color:#fff" href="index.html#servicios" data-track="cta_ver_servicios">Ver servicios</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <span><img class="fm" src="logo.svg" alt="" width="22" height="22">© <span id="y"></span> Rubén Ramos · Perú</span>
+    <span><a href="alianzas.html">Alianzas</a> · <a href="privacidad.html">Privacidad</a> · <a href="https://www.linkedin.com/in/rubengrb" target="_blank" rel="noopener">LinkedIn</a></span>
+  </div>
+</footer>
+<a class="wa" id="waFloat" href="index.html#contacto">WhatsApp</a>
+<script src="assets/common.js"></script>
+<script>
+
+(function(){
+  var R=[['Servidor de correo sin parche de seguridad','Crítica',14],['Base de datos expuesta a internet','Crítica',14],['Cuentas administrativas sin doble verificación','Alta',9],['Equipos con sistema operativo sin soporte','Alta',8],['Copias de respaldo sin prueba de restauración','Alta',8],['Aplicación web con un componente vulnerable','Alta',7],['Contraseñas compartidas entre áreas','Media',5],['Registro de accesos incompleto','Media',4],['Puertos de administración abiertos sin necesidad','Media',4],['Falta de capacitación contra phishing','Media',3],['Inventario de activos desactualizado','Baja',2],['Políticas sin revisión anual','Baja',1]];
+  var done=R.map(function(){return false;});
+  var ul=document.getElementById('risks'), flt=document.getElementById('flt');
+  function score(){ var s=100; R.forEach(function(r,i){ if(!done[i]) s-=r[2]; }); return s; }
+  function paint(){
+    var s=score(), lv=document.getElementById('level'), mt=document.getElementById('meter');
+    document.getElementById('score').textContent=s;
+    lv.textContent = s<40 ? 'Riesgo alto' : s<70 ? 'Riesgo medio' : 'Riesgo bajo';
+    mt.style.width=s+'%'; mt.style.background = s<40 ? '#E4572E' : s<70 ? '#FFC845' : '#0E8F8A';
+    document.getElementById('open').textContent = done.filter(function(d){return !d;}).length+' riesgos abiertos';
+    ul.innerHTML='';
+    R.forEach(function(r,i){
+      if(flt.value && r[1]!==flt.value) return;
+      var li=document.createElement('li'); if(done[i]) li.className='done';
+      var sp=document.createElement('span'); sp.innerHTML='<span class="sev '+r[1]+'">'+r[1]+'</span>'+r[0];
+      var b=document.createElement('button'); b.type='button'; b.className='btn ghost sm'; b.textContent=done[i]?'Reabrir':'Cerrar riesgo';
+      b.addEventListener('click', function(){ done[i]=!done[i]; paint(); });
+      li.appendChild(sp); li.appendChild(b); ul.appendChild(li);
+    });
+  }
+  flt.addEventListener('change', paint);
+  var A=[['Inicio de sesión desde un país inusual en una cuenta administrativa',92],['Subida masiva de archivos a un servicio externo',81],['Muchos intentos fallidos en el servidor de correo',64]];
+  var al=document.getElementById('alerts'), log=document.getElementById('log');
+  A.forEach(function(a){
+    var li=document.createElement('li'), sp=document.createElement('span'); sp.innerHTML='<b style="font-family:var(--serif);font-weight:400;font-size:1.3rem">'+a[1]+'</b> '+a[0];
+    var box=document.createElement('span'); box.style.display='flex'; box.style.gap='.4rem';
+    function act(txt, label){ var b=document.createElement('button'); b.type='button'; b.className='btn ghost sm'; b.textContent=label; b.addEventListener('click', function(){
+      var p=document.createElement('div'); var d=new Date(); p.textContent='Decisión humana: '+txt+' · '+a[0].toLowerCase()+' · '+d.toLocaleTimeString('es-PE',{hour:'2-digit',minute:'2-digit'}); log.insertBefore(p,log.firstChild); li.style.opacity='.5'; box.querySelectorAll('button').forEach(function(x){x.disabled=true;}); }); box.appendChild(b); }
+    act('acción aprobada','Aprobar'); act('alerta descartada','Descartar');
+    li.appendChild(sp); li.appendChild(box); al.appendChild(li);
+  });
+  paint();
+})();
+
+</script>
+<script>if("serviceWorker"in navigator&&location.protocol.indexOf("http")===0)addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})</script></body>
+</html>

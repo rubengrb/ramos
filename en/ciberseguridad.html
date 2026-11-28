@@ -1,0 +1,127 @@
+<!doctype html>
+
+<html data-btn="a" data-nav="b" lang="en">
+<head>
+<meta charset="utf-8"/><script>try{var t=localStorage.getItem("rr-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t;try{var pc=JSON.parse(localStorage.getItem("rr-cfg")||"null");if(pc&&/^[a-k]$/i.test(pc.palette||""))document.documentElement.setAttribute("data-palette",pc.palette.toLowerCase())}catch(e){}if(sessionStorage.getItem("pt")){sessionStorage.removeItem("pt");document.documentElement.classList.add("pt-cover","pt-arr")}}catch(e){}</script>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Cybersecurity dashboard for the public sector · Rubén Ramos</title>
+<meta content="Proposed initiative: a security posture dashboard for public entities, with an interactive demonstration using sample data." name="description"/>
+<link href="../favicon.svg" rel="icon" type="image/svg+xml"/><link href="../apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="website" property="og:type"/>
+<meta content="es_PE" property="og:locale"/>
+<meta content="Cybersecurity dashboard for the public sector · Rubén Ramos" property="og:title"/>
+<meta content="Proposed initiative: a security posture dashboard for public entities, with an interactive demonstration using sample data." property="og:description"/>
+<meta content="../og-image-en.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&amp;family=Source+Sans+3:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="../assets/inner.css" rel="stylesheet"/>
+<script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
+<link rel="manifest" href="../manifest.webmanifest"><meta name="theme-color" content="#0B2A4A"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rubén Ramos"></head>
+<body>
+<div class="prog" id="prog"></div>
+<nav class="top"><div class="wrap"><a class="brand" href="index.html"><img alt="" class="bm" height="34" src="../logo.svg" width="34"/><span class="bt"><img alt="Rubén Ramos" class="bw" height="40" src="../marca-nombre.svg" width="102"/><span class="role">Digital transformation and AI specialist</span></span></a><ul><li><a href="index.html#servicios">Services</a></li><li><a href="index.html#rubros">Sectors</a></li><li><a href="index.html#trabajo">How I work</a></li><li><a href="problemas.html">How I think</a></li><li><a href="index.html#trayectoria">Background</a></li><li><a href="alianzas.html">Partnerships</a></li></ul><a class="btn" data-track="nav_conversemos" href="index.html#contacto">Let's talk</a></div></nav>
+<main>
+<section class="ph">
+<div class="wrap">
+<a class="crumb" href="problemas.html">← How I think</a>
+<h1>From finding the gap after an incident has already happened, <span class="hl">to seeing and closing risks beforehand</span></h1>
+<p class="lede">A security posture dashboard for public entities: which assets you have, which risks are open and what to fix first.</p>
+<ul class="feat">
+<li>A single view of risk that decision-makers can understand</li>
+<li>Clear priorities: first what exposes the entity the most</li>
+<li>Alerts sorted with AI support, and every decision made by a person</li>
+</ul>
+<p class="note-demo">Proposed initiative. The demonstration uses a fictional entity and made-up risks.</p>
+</div>
+</section>
+<section class="white" style="padding:3.6rem 0">
+<div class="wrap">
+<div class="demo">
+<div class="demo-h"><span>Demo Entity · security posture</span><span class="badge">Demonstration · sample data</span></div>
+<div class="demo-c">
+<div>
+<div class="score" id="score">0</div>
+<div id="level" style="font-weight:600"></div>
+<div class="meter"><i id="meter"></i></div>
+<div class="ctl"><label>Show<select aria-label="Filter by severity" id="flt" style="width:auto"><option value="">All risks</option><option>Critical</option><option>High</option><option>Medium</option><option>Low</option></select></label><span id="open" style="font-size:.92rem;color:var(--muted)"></span></div>
+<ul class="list" id="risks"></ul>
+</div>
+<div>
+<div class="panel"><b>AI-prioritized alerts</b><span style="font-size:.95rem">AI ranks by risk. You decide what to do.</span></div>
+<ul class="list" id="alerts"></ul>
+<div aria-live="polite" class="log" id="log"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section style="padding:3rem 0 4.5rem">
+<div class="wrap">
+<h2>Safeguards and <span class="hb">next step</span></h2>
+<div class="det">
+<details open=""><summary>Safeguards and limits</summary><div><ul><li>AI prioritizes alerts; an analyst reviews and decides</li><li>No blocking action is carried out without human approval</li><li>Everything is logged: what was suggested, who decided and when</li><li>No real vulnerabilities of any entity are published</li></ul></div></details>
+<details><summary>How to start</summary><div><p>We start with a 30-minute conversation to see if it's a fit. Then I build a demonstration with what you need and, if it works, we move to a limited pilot with scope and agreements in writing.</p></div></details>
+</div>
+</div>
+</section>
+<section class="contact" style="padding:4.5rem 0">
+<div class="wrap" style="grid-template-columns:1fr;gap:1.2rem">
+<h2>Do you need <span class="hb">something like this</span> in your organization?</h2>
+<p class="lede">I build it with you. We start with a demonstration made to fit your case and, if it works, we move to a limited pilot.</p>
+<div style="display:flex;gap:.9rem;flex-wrap:wrap;margin-top:.6rem">
+<a class="btn" data-agenda="" data-track="agendar_demo" href="index.html#contacto" style="background:var(--sun);border-color:var(--sun);color:var(--ink)">Let's talk for 30 minutes</a>
+<a class="btn ghost lnk-m" data-track="cta_ver_servicios" href="index.html#servicios" style="color:#fff;border-color:#fff">See services</a>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<span><img alt="" class="fm" height="22" src="../logo.svg" width="22"/>© <span id="y"></span> Rubén Ramos · Peru</span>
+<span><a href="alianzas.html">Partnerships</a> · <a href="privacidad.html">Privacy</a> · <a href="https://www.linkedin.com/in/rubengrb" rel="noopener" target="_blank">LinkedIn</a></span>
+</div>
+</footer>
+<a class="wa" href="index.html#contacto" id="waFloat">WhatsApp</a>
+<script src="../assets/common.js"></script>
+<script>
+
+(function(){
+  var R=[['Mail server missing a security patch','Critical',14],['Database exposed to the internet','Critical',14],['Administrative accounts without two-step verification','High',9],['Machines running an unsupported operating system','High',8],['Backups with no restore test','High',8],['Web application with a vulnerable component','High',7],['Passwords shared across areas','Medium',5],['Incomplete access log','Medium',4],['Administration ports open unnecessarily','Medium',4],['No phishing awareness training','Medium',3],['Outdated asset inventory','Low',2],['Policies without annual review','Low',1]];
+  var done=R.map(function(){return false;});
+  var ul=document.getElementById('risks'), flt=document.getElementById('flt');
+  function score(){ var s=100; R.forEach(function(r,i){ if(!done[i]) s-=r[2]; }); return s; }
+  function paint(){
+    var s=score(), lv=document.getElementById('level'), mt=document.getElementById('meter');
+    document.getElementById('score').textContent=s;
+    lv.textContent = s<40 ? 'High risk' : s<70 ? 'Medium risk' : 'Low risk';
+    mt.style.width=s+'%'; mt.style.background = s<40 ? '#E4572E' : s<70 ? '#FFC845' : '#0E8F8A';
+    document.getElementById('open').textContent = done.filter(function(d){return !d;}).length+' riesgos abiertos';
+    ul.innerHTML='';
+    R.forEach(function(r,i){
+      if(flt.value && r[1]!==flt.value) return;
+      var li=document.createElement('li'); if(done[i]) li.className='done';
+      var sp=document.createElement('span'); sp.innerHTML='<span class="sev '+r[1]+'">'+r[1]+'</span>'+r[0];
+      var b=document.createElement('button'); b.type='button'; b.className='btn ghost sm'; b.textContent=done[i]?'Reopen':'Close risk';
+      b.addEventListener('click', function(){ done[i]=!done[i]; paint(); });
+      li.appendChild(sp); li.appendChild(b); ul.appendChild(li);
+    });
+  }
+  flt.addEventListener('change', paint);
+  var A=[['Sign-in from an unusual country on an administrative account',92],['Mass file upload to an external service',81],['Many failed attempts on the mail server',64]];
+  var al=document.getElementById('alerts'), log=document.getElementById('log');
+  A.forEach(function(a){
+    var li=document.createElement('li'), sp=document.createElement('span'); sp.innerHTML='<b style="font-family:var(--serif);font-weight:400;font-size:1.3rem">'+a[1]+'</b> '+a[0];
+    var box=document.createElement('span'); box.style.display='flex'; box.style.gap='.4rem';
+    function act(txt, label){ var b=document.createElement('button'); b.type='button'; b.className='btn ghost sm'; b.textContent=label; b.addEventListener('click', function(){
+      var p=document.createElement('div'); var d=new Date(); p.textContent='Human decision: '+txt+' · '+a[0].toLowerCase()+' · '+d.toLocaleTimeString('en-US',{hour:'2-digit',minute:'2-digit'}); log.insertBefore(p,log.firstChild); li.style.opacity='.5'; box.querySelectorAll('button').forEach(function(x){x.disabled=true;}); }); box.appendChild(b); }
+    act('action approved','Approve'); act('alert dismissed','Dismiss');
+    li.appendChild(sp); li.appendChild(box); al.appendChild(li);
+  });
+  paint();
+})();
+
+</script>
+<script>if("serviceWorker"in navigator&&location.protocol.indexOf("http")===0)addEventListener("load",function(){navigator.serviceWorker.register("../sw.js").catch(function(){})})</script></body>
+</html>

@@ -1,0 +1,139 @@
+/* ===== Formularios estándar (index y alianzas) =====
+   Tres diseños elegibles desde el panel: html[data-forms=a|b|c]. A es el predeterminado.
+   A: tarjeta con panel de compromisos · B: por pasos · C: una columna, ejecutivo */
+.fx{
+  --fx-card:#fff;--fx-tx:#0B1F36;--fx-mut:#55616E;--fx-ln:#D5DDE5;--fx-fld:#7B8794;
+  --fx-navy:#0B2A4A;--fx-on:#fff;--fx-sel:#0B2A4A;--fx-on-sel:#fff;--fx-gold:#B7791F;--fx-gold-t:#0B1F36;
+  --fx-ac:#3D5A80;--fx-ok:#2E7D5B;--fx-bad:#B3261E;--fx-ring:rgba(61,90,128,.28);
+  display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);max-width:920px;margin-top:28px;
+  background:var(--fx-card);color:var(--fx-tx);border:1px solid var(--fx-ln);border-radius:14px;overflow:hidden;
+  font-family:var(--fui,'Plus Jakarta Sans'),system-ui,sans-serif;font-size:1rem;line-height:1.5;text-align:left
+}
+:root[data-theme=dark] .fx{
+  --fx-card:#112238;--fx-tx:#E8EEF5;--fx-mut:#A9B7C6;--fx-ln:#243A52;--fx-fld:#6F849B;
+  --fx-navy:#0C2440;--fx-sel:#8DB8EA;--fx-on-sel:#0A1522;--fx-gold:#D9A441;--fx-ac:#8DB8EA;
+  --fx-ok:#4FB58A;--fx-bad:#F2A6A0;--fx-ring:rgba(141,184,234,.32)
+}
+.fx *,.fx *::before,.fx *::after{box-sizing:border-box}
+
+/* panel de compromisos (A) */
+.fx .fx-side{background:var(--fx-navy);color:var(--fx-on);padding:28px 26px}
+.fx .fx-side h3{font-size:1.4rem;line-height:1.2;color:inherit;margin:0 0 6px}
+.fx .fx-side ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:14px}
+.fx .fx-side li{display:flex;gap:12px;align-items:flex-start;font-size:1rem;line-height:1.35;color:inherit}
+.fx .fx-side li svg{width:21px;height:21px;flex:none;margin-top:1px;color:#E5B15A}
+
+/* formulario */
+.fx .fx-form{display:grid;gap:14px;align-content:start;margin:0;padding:26px;max-width:none;background:transparent;color:inherit;border-radius:0;position:relative;min-width:0}
+.fx .fx-top,.fx .fx-head{display:none}
+.fx .fx-step{display:grid;gap:14px;border:0;margin:0;padding:0;min-width:0}
+.fx .fx-ttl{font-size:1.5rem;line-height:1.2;margin:0;color:var(--fx-tx)}
+.fx .fx-sub{margin:6px 0 0;color:var(--fx-mut);font-size:.98rem}
+
+/* opciones en botones */
+.fx .fx-chips{border:0;padding:0;margin:0;min-width:0}
+.fx .fx-chips legend{font-weight:600;padding:0;margin:0 0 10px;font-size:1rem;color:var(--fx-tx)}
+.fx .fx-opts{display:flex;flex-wrap:wrap;gap:8px}
+.fx .fx-opts label{position:relative;display:block;cursor:pointer;margin:0}
+.fx .fx-opts input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.fx .fx-opts span{display:inline-block;padding:7px 14px;font-size:.95rem;font-weight:500;border:1.5px solid var(--fx-ln);border-radius:99px;background:var(--fx-card);color:var(--fx-tx);transition:border-color .2s,background .2s,color .2s}
+.fx .fx-opts label:hover span{border-color:var(--fx-fld)}
+.fx .fx-opts input:checked+span{background:var(--fx-sel);border-color:var(--fx-sel);color:var(--fx-on-sel)}
+.fx .fx-opts input:focus-visible+span{outline:3px solid var(--fx-gold);outline-offset:2px}
+
+/* campos */
+.fx .fx-row{display:grid;gap:0;margin:0}
+.fx .fx-fld{display:flex;align-items:center;gap:10px;margin:0;padding:0 14px;min-height:50px;background:var(--fx-card);border:1px solid var(--fx-fld);border-radius:8px;font-weight:400;cursor:text;transition:border-color .2s,box-shadow .2s}
+.fx .fx-fld:focus-within{border-color:var(--fx-ac);box-shadow:0 0 0 3px var(--fx-ring)}
+.fx .fx-lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.fx .fx-ic{width:20px;height:20px;flex:none;color:var(--fx-ac)}
+.fx .fx-form .fx-fld input,.fx .fx-form .fx-fld textarea,.fx .fx-form .fx-fld select{display:block;width:100%;min-width:0;margin:0;padding:12px 0;border:0;border-radius:0;outline:0;box-shadow:none;background:transparent;color:var(--fx-tx);font:inherit}
+.fx .fx-form .fx-fld input::placeholder,.fx .fx-form .fx-fld textarea::placeholder{color:var(--fx-mut);opacity:.85}
+.fx .fx-fld.ta{align-items:flex-start}
+.fx .fx-fld.ta .fx-ic{margin-top:15px}
+.fx .fx-fld textarea{resize:vertical;min-height:96px}
+.fx .fx-form .fx-fld.sel select{appearance:none;-webkit-appearance:none;cursor:pointer;padding-right:26px;
+  background-image:linear-gradient(45deg,transparent 50%,var(--fx-ac) 50%),linear-gradient(135deg,var(--fx-ac) 50%,transparent 50%);
+  background-position:calc(100% - 9px) 52%,calc(100% - 4px) 52%;background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+.fx .fx-fld select option{background:var(--fx-card);color:var(--fx-tx)}
+.fx .fx-msg{display:none;margin:6px 0 0;color:var(--fx-bad);font-size:.9rem;font-weight:600;line-height:1.3}
+.fx .fx-row.bad .fx-fld{border-color:var(--fx-bad)}
+.fx .fx-row.bad .fx-msg{display:block}
+
+/* acciones */
+.fx .fx-act{display:grid;gap:10px;margin-top:4px}
+.fx .fx-go,.fx .fx-alt{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:50px;margin:0;padding:12px 18px;border-radius:8px;font:inherit;font-weight:600;text-align:center;text-decoration:none;cursor:pointer;transition:filter .2s,background .2s,color .2s,transform .15s}
+.fx .fx-go{background:var(--fx-gold);border:1.5px solid var(--fx-gold);color:var(--fx-gold-t)}
+.fx .fx-go:hover{filter:brightness(1.08)}
+.fx .fx-alt{background:transparent;border:1.5px solid var(--fx-fld);color:var(--fx-tx)}
+.fx .fx-alt:hover{border-color:var(--fx-tx)}
+.fx .fx-go:active,.fx .fx-alt:active{transform:scale(.985)}
+.fx .fx-go:disabled{opacity:.7;cursor:progress}
+.fx .fx-go:focus-visible,.fx .fx-alt:focus-visible{outline:3px solid var(--fx-ac);outline-offset:2px}
+.fx .fx-nav{display:none}
+.fx .fstat{margin:0;min-height:1.4em;font-size:.95rem;font-weight:600}
+.fx .fstat.ok{color:var(--fx-ok)}
+.fx .fstat.err{color:var(--fx-bad)}
+.fx .fx-priv{margin:0;font-size:.88rem;color:var(--fx-mut)}
+.fx .fx-priv a{color:var(--fx-ac);font-weight:600}
+
+@media(max-width:760px){
+  .fx{grid-template-columns:minmax(0,1fr);border-radius:12px}
+  .fx .fx-side{padding:22px 20px}
+  .fx .fx-form{padding:20px}
+}
+
+/* ===== B · por pasos y C · una columna: sin panel lateral, con etiquetas visibles ===== */
+html[data-forms=b] .fx,html[data-forms=c] .fx{grid-template-columns:minmax(0,1fr);border-top:4px solid var(--fx-navy);max-width:640px}
+:root[data-theme=dark][data-forms=b] .fx,:root[data-theme=dark][data-forms=c] .fx{border-top-color:var(--fx-ac)}
+html[data-forms=b] .fx .fx-side,html[data-forms=c] .fx .fx-side{display:none}
+html[data-forms=b] .fx .fx-top,html[data-forms=c] .fx .fx-top{display:block}
+html[data-forms=b] .fx .fx-lbl,html[data-forms=c] .fx .fx-lbl{position:static;width:auto;height:auto;overflow:visible;clip:auto;white-space:normal;display:block;margin:0 0 5px;font-weight:600;font-size:.95rem;color:var(--fx-tx)}
+html[data-forms=b] .fx .fx-fld,html[data-forms=c] .fx .fx-fld{display:block;padding:0;min-height:0;background:transparent;border:0;box-shadow:none;cursor:default}
+html[data-forms=b] .fx .fx-ic,html[data-forms=c] .fx .fx-ic{display:none}
+html[data-forms=b] .fx .fx-fld input,html[data-forms=b] .fx .fx-fld textarea,html[data-forms=b] .fx .fx-fld select,
+html[data-forms=c] .fx .fx-fld input,html[data-forms=c] .fx .fx-fld textarea,html[data-forms=c] .fx .fx-fld select{padding:11px 12px;min-height:46px;border:1px solid var(--fx-fld);border-radius:8px;background-color:var(--fx-card);transition:border-color .2s,box-shadow .2s}
+html[data-forms=b] .fx .fx-fld input:focus,html[data-forms=b] .fx .fx-fld textarea:focus,html[data-forms=b] .fx .fx-fld select:focus,
+html[data-forms=c] .fx .fx-fld input:focus,html[data-forms=c] .fx .fx-fld textarea:focus,html[data-forms=c] .fx .fx-fld select:focus{border-color:var(--fx-ac);box-shadow:0 0 0 3px var(--fx-ring)}
+html[data-forms=b] .fx .fx-fld.sel select,html[data-forms=c] .fx .fx-fld.sel select{padding-right:34px;background-position:calc(100% - 17px) 52%,calc(100% - 12px) 52%}
+html[data-forms=b] .fx .fx-row.bad input,html[data-forms=b] .fx .fx-row.bad textarea,
+html[data-forms=c] .fx .fx-row.bad input,html[data-forms=c] .fx .fx-row.bad textarea{border-color:var(--fx-bad)}
+html[data-forms=b] .fx .fx-form,html[data-forms=c] .fx .fx-form{gap:16px}
+
+/* C · validación al salir de cada campo */
+.fx .fx-row.good .fx-msg{display:none}
+html[data-forms=c] .fx .fx-row.good .fx-msg{display:block;color:var(--fx-ok);margin-top:5px}
+html[data-forms=c] .fx .fx-row.good .fx-msg::before{content:"✓ "}
+html[data-forms=c] .fx .fx-row.good input,html[data-forms=c] .fx .fx-row.good textarea{border-color:var(--fx-ok)}
+
+/* B · pasos */
+html[data-forms=b] .fx .fx-sub{display:none}
+html[data-forms=b] .fx .fx-ttl{font-size:1.25rem}
+html[data-forms=b] .fx .fx-head{display:block}
+.fx .fx-count{display:block;font-size:.9rem;font-weight:600;color:var(--fx-mut)}
+.fx .fx-bar{display:flex;gap:6px;margin:8px 0 0}
+.fx .fx-bar i{flex:1;height:5px;border-radius:3px;background:var(--fx-ln);transition:background .3s}
+.fx .fx-bar i.on{background:var(--fx-gold)}
+.fx .fx-stt{display:block;margin-top:14px;font-family:var(--ftit,'Plus Jakarta Sans'),Georgia,serif;font-weight:700;font-size:1.3rem;line-height:1.2;color:var(--fx-tx)}
+html[data-forms=b] .fx .fx-step:not(.cur){display:none}
+html[data-forms=b] .fx .fx-step .fx-chips legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+html[data-forms=b] .fx .fx-nav{display:flex;gap:8px}
+html[data-forms=b] .fx .fx-nav .fx-back{flex:0 0 100px;width:auto}
+html[data-forms=b] .fx .fx-nav .fx-next{flex:1}
+html[data-forms=b] .fx .fx-form.fx-first .fx-back{display:none}
+html[data-forms=b] .fx .fx-form:not(.fx-last) .fx-send,html[data-forms=b] .fx .fx-form:not(.fx-last) .fx-wa{display:none}
+html[data-forms=b] .fx .fx-form.fx-last .fx-next{display:none}
+html[data-forms=b] .fx .fx-form:not(.fx-last) .fx-priv{display:none}
+html[data-forms=b] .fx .fx-form.fx-last .fx-nav .fx-back{flex:1}
+html[data-forms=b] .fx .fx-form.fx-last .fx-nav{order:3}
+@media (prefers-reduced-motion:no-preference){
+  html[data-forms=b] .fx .fx-step.cur{animation:fxin .3s ease}
+  @keyframes fxin{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:none}}
+}
+@media(max-width:560px){html[data-forms=b] .fx .fx-nav .fx-back{flex-basis:88px}}
+
+html:root[data-theme] .fx{--fx-gold:var(--aji,#B7791F);--fx-gold-t:var(--btn-t,#0B1F36)}
+
+/* alinea el formulario con las tarjetas de contacto */
+.fx{max-width:none}
+html[data-forms=b] .fx,html[data-forms=c] .fx{max-width:640px}

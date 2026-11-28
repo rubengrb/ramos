@@ -1,0 +1,142 @@
+<!doctype html>
+
+<html data-btn="a" data-nav="b" lang="en">
+<head>
+<meta charset="utf-8"/><script>try{var t=localStorage.getItem("rr-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t;try{var pc=JSON.parse(localStorage.getItem("rr-cfg")||"null");if(pc&&/^[a-k]$/i.test(pc.palette||""))document.documentElement.setAttribute("data-palette",pc.palette.toLowerCase())}catch(e){}if(sessionStorage.getItem("pt")){sessionStorage.removeItem("pt");document.documentElement.classList.add("pt-cover","pt-arr")}}catch(e){}</script>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Tracking sanitation works in the field · Rubén Ramos</title>
+<meta content="Proposed initiative: tracking sanitation works from the phone, offline, with an interactive demonstration using sample data." name="description"/>
+<link href="../favicon.svg" rel="icon" type="image/svg+xml"/><link href="../apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="website" property="og:type"/>
+<meta content="es_PE" property="og:locale"/>
+<meta content="Tracking sanitation works in the field · Rubén Ramos" property="og:title"/>
+<meta content="Proposed initiative: tracking sanitation works from the phone, offline, with an interactive demonstration using sample data." property="og:description"/>
+<meta content="../og-image-en.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&amp;family=Source+Sans+3:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="../assets/inner.css" rel="stylesheet"/>
+<script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
+<link rel="manifest" href="../manifest.webmanifest"><meta name="theme-color" content="#0B2A4A"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rubén Ramos"></head>
+<body>
+<div class="prog" id="prog"></div>
+<nav class="top"><div class="wrap"><a class="brand" href="index.html"><img alt="" class="bm" height="34" src="../logo.svg" width="34"/><span class="bt"><img alt="Rubén Ramos" class="bw" height="40" src="../marca-nombre.svg" width="102"/><span class="role">Digital transformation and AI specialist</span></span></a><ul><li><a href="index.html#servicios">Services</a></li><li><a href="index.html#rubros">Sectors</a></li><li><a href="index.html#trabajo">How I work</a></li><li><a href="problemas.html">How I think</a></li><li><a href="index.html#trayectoria">Background</a></li><li><a href="alianzas.html">Partnerships</a></li></ul><a class="btn" data-track="nav_conversemos" href="index.html#contacto">Let's talk</a></div></nav>
+<main>
+<section class="ph">
+<div class="wrap">
+<a class="crumb" href="problemas.html">← How I think</a>
+<h1>From paper forms and late reports, <span class="hl">to works seen in the field and decided the same day</span></h1>
+<p class="lede">Tracking sanitation works from the supervisor's phone: photos, location and progress, even where there is no signal.</p>
+<ul class="feat">
+<li>Supervisors who record in the field and sync when signal returns</li>
+<li>Authorities who see the real progress of each work every day</li>
+<li>Less repeated data entry and fewer errors when consolidating</li>
+</ul>
+<p class="note-demo">Proposed initiative. The demonstration uses fictional works; it uses no data or systems from any entity.</p>
+</div>
+</section>
+<section class="white" style="padding:3.6rem 0">
+<div class="wrap">
+<div class="demo">
+<div class="demo-h"><span>Works tracking</span><span class="badge">Demonstration · sample data</span></div>
+<div class="demo-c">
+<div>
+<svg aria-label="Schematic map with five fictional works" id="map" role="img" viewbox="0 0 400 260">
+<rect fill="#EAF2F1" height="260" rx="8" width="400"></rect>
+<path d="M-10 190 C80 150 120 230 200 170 S330 90 410 120" fill="none" stroke="#A9D9D4" stroke-linecap="round" stroke-width="14"></path>
+<g id="pins"></g>
+</svg>
+<div class="bars" id="bars"></div>
+</div>
+<div>
+<form id="f" novalidate="">
+<div aria-label="Connection" class="seg sm" role="group"><button aria-pressed="true" data-c="1" type="button">With signal</button><button aria-pressed="false" data-c="0" type="button">No signal</button></div>
+<label class="f">Site<select id="obra"></select></label>
+<label class="f">Observed progress: <output id="av">0</output>%<input id="avr" max="100" min="0" style="accent-color:var(--teal-dark)" type="range" value="0"/></label>
+<button class="btn" type="submit">Log visit</button>
+</form>
+<div aria-live="polite" class="status" id="st">With signal: records are sent instantly.</div>
+<div class="kpis"><div><b id="k1">0%</b><span>Average progress</span></div><div><b id="k2">0</b><span>Records to sync</span></div></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section style="padding:3rem 0 4.5rem">
+<div class="wrap">
+<h2>Safeguards and <span class="hb">next step</span></h2>
+<div class="det">
+<details open=""><summary>Safeguards and limits</summary><div><ul><li>AI can suggest labels for photos; the supervisor validates</li><li>Automatic reports are reviewed by a person before they circulate</li><li>Each entity's data is handled under its authorization and its rules</li></ul></div></details>
+<details><summary>How to start</summary><div><p>We start with a 30-minute conversation to see if it's a fit. Then I build a demonstration with what you need and, if it works, we move to a limited pilot with scope and agreements in writing.</p></div></details>
+</div>
+</div>
+</section>
+<section class="contact" style="padding:4.5rem 0">
+<div class="wrap" style="grid-template-columns:1fr;gap:1.2rem">
+<h2>Do you need <span class="hb">something like this</span> in your organization?</h2>
+<p class="lede">I build it with you. We start with a demonstration made to fit your case and, if it works, we move to a limited pilot.</p>
+<div style="display:flex;gap:.9rem;flex-wrap:wrap;margin-top:.6rem">
+<a class="btn" data-agenda="" data-track="agendar_demo" href="index.html#contacto" style="background:var(--sun);border-color:var(--sun);color:var(--ink)">Let's talk for 30 minutes</a>
+<a class="btn ghost lnk-m" data-track="cta_ver_servicios" href="index.html#servicios" style="color:#fff;border-color:#fff">See services</a>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<span><img alt="" class="fm" height="22" src="../logo.svg" width="22"/>© <span id="y"></span> Rubén Ramos · Peru</span>
+<span><a href="alianzas.html">Partnerships</a> · <a href="privacidad.html">Privacy</a> · <a href="https://www.linkedin.com/in/rubengrb" rel="noopener" target="_blank">LinkedIn</a></span>
+</div>
+</footer>
+<a class="wa" href="index.html#contacto" id="waFloat">WhatsApp</a>
+<script src="../assets/common.js"></script>
+<script>
+
+(function(){
+  var O=[['Drinking water · Site A',20,60,70],['Sewerage · Site B',45,150,120],['Reservoir · Site C',60,230,95],['Treatment plant · Site D',10,300,170],['Connections · Site E',75,100,200]];
+  var online=true, queue=[], syncing=false;
+  var sel=document.getElementById('obra'), avr=document.getElementById('avr'), avo=document.getElementById('av'), bars=document.getElementById('bars'), pins=document.getElementById('pins'), st=document.getElementById('st'), NS='http://www.w3.org/2000/svg';
+  O.forEach(function(o,i){ var op=document.createElement('option'); op.value=i; op.textContent=o[0]; sel.appendChild(op); });
+  function col(v){ return v<30 ? '#E4572E' : v<60 ? '#FFC845' : '#0E8F8A'; }
+  function paint(){
+    bars.innerHTML=''; pins.innerHTML=''; var sum=0;
+    O.forEach(function(o,i){
+      sum+=o[1];
+      var r=document.createElement('div'); r.className='bar-row'; r.innerHTML='<span>'+o[0]+'</span><span class="track"><i style="width:'+o[1]+'%"></i></span><b>'+o[1]+'%</b>'; bars.appendChild(r);
+      var g=document.createElementNS(NS,'g'), c=document.createElementNS(NS,'circle'), t=document.createElementNS(NS,'text');
+      c.setAttribute('cx',o[2]); c.setAttribute('cy',o[3]); c.setAttribute('r',14); c.setAttribute('fill',col(o[1])); c.setAttribute('stroke','#0F1B2D'); c.setAttribute('stroke-width',2);
+      t.setAttribute('x',o[2]); t.setAttribute('y',o[3]+4); t.setAttribute('text-anchor','middle'); t.textContent=String.fromCharCode(65+i);
+      g.appendChild(c); g.appendChild(t); pins.appendChild(g);
+    });
+    document.getElementById('k1').textContent=Math.round(sum/O.length)+'%';
+    document.getElementById('k2').textContent=queue.length;
+  }
+  function msg(){
+    if(syncing){ st.className='status'; st.textContent='Syncing…'; }
+    else if(!online){ st.className='status off'; st.textContent='No signal: '+queue.length+' record(s) saved on the phone.'; }
+    else { st.className='status'; st.textContent='With signal: records are sent instantly.'; }
+  }
+  function sync(){
+    if(!queue.length){ syncing=false; msg(); paint(); return; }
+    syncing=true; msg();
+    setTimeout(function(){ var q=queue.shift(); O[q.i][1]=q.v; paint(); sync(); }, 650);
+  }
+  function setConn(v){
+    online=v; document.querySelectorAll('.seg button').forEach(function(b){ b.setAttribute('aria-pressed', String((+b.dataset.c===1)===v)); });
+    msg(); if(v && queue.length) sync();
+  }
+  document.querySelectorAll('.seg button').forEach(function(b){ b.addEventListener('click', function(){ setConn(+b.dataset.c===1); }); });
+  function loadObra(){ var o=O[+sel.value]; avr.value=o[1]; avo.textContent=o[1]; }
+  sel.addEventListener('change', loadObra);
+  avr.addEventListener('input', function(){ avo.textContent=avr.value; });
+  document.getElementById('f').addEventListener('submit', function(e){
+    e.preventDefault(); var i=+sel.value, v=+avr.value;
+    if(online){ O[i][1]=v; paint(); } else { queue.push({i:i,v:v}); paint(); msg(); }
+  });
+  loadObra(); paint(); msg();
+})();
+
+</script>
+<script>if("serviceWorker"in navigator&&location.protocol.indexOf("http")===0)addEventListener("load",function(){navigator.serviceWorker.register("../sw.js").catch(function(){})})</script></body>
+</html>
