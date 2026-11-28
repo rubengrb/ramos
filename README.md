@@ -11,4 +11,4 @@ Sitio estático en español e inglés (`/en/`) para presentar servicios de proce
 GitHub Pages desde la rama `main`, carpeta raíz. Al cambiar archivos, sube el número de versión `V` en `sw.js` para que los visitantes reciban lo nuevo.
 
 ## Nota
-El panel de administración (`admin.html`) solo funciona dentro del sitio publicado como artefacto de Claude, por eso no está en este repositorio.
+El panel de administración (`admin.html`) está incluido, pero solo se desbloquea dentro del sitio publicado como artefacto de Claude, con tu cuenta. En GitHub Pages muestra un aviso de acceso bloqueado y no cambia nada.
