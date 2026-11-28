@@ -260,7 +260,22 @@ button{font:inherit;font-weight:600;min-height:46px;border-radius:8px;padding:0 
   });
   $('reset').addEventListener('click',function(){ fill(DEF); setMsg('Valores recomendados cargados. Falta guardar.'); });
   document.addEventListener('input',function(){ setMsg(''); });
-  if(!(window.claude&&window.claude.use)){ lock('Abre este panel desde el sitio publicado en tu cuenta de Claude.'); return; }
+  if(!(window.claude&&window.claude.use)){
+    /* Modo archivo (GitHub): lee config.json y genera uno nuevo para subir al repositorio */
+    var FILEMODE=true; $('save').textContent='Descargar config.json';
+    var cp=document.createElement('button'); cp.className='sec'; cp.type='button'; cp.textContent='Copiar'; $('save').parentNode.insertBefore(cp,$('save'));
+    var gh=document.createElement('a'); gh.className='sec'; gh.target='_blank'; gh.rel='noopener'; gh.href='https://github.com/rubengrb/ramos/edit/main/config.json'; gh.textContent='Editar en GitHub'; gh.style.cssText='padding:10px 14px;border-radius:999px;text-decoration:none;font-weight:600'; $('save').parentNode.insertBefore(gh,$('save'));
+    var nt=document.querySelector('.note:last-of-type'); var ns=document.querySelectorAll('#app .note'); var last=ns[ns.length-1];
+    if(last) last.textContent='Estás en modo archivo: elige las opciones, pulsa "Copiar" o "Descargar config.json" y reemplaza el contenido de config.json en el repositorio (botón "Editar en GitHub"). Los visitantes ven el cambio al recargar, cuando GitHub Pages termina de publicar (1 a 2 minutos).';
+    function json(){ return JSON.stringify(read(),null,2)+'\n'; }
+    $('save').onclick=null; $('save').replaceWith($('save').cloneNode(true));
+    $('save').addEventListener('click',function(){ var o=read(); if(!valid(o)){ setMsg('Revisa los campos marcados.','bad'); return; }
+      var b=new Blob([json()],{type:'application/json'}), u=URL.createObjectURL(b), l=document.createElement('a'); l.href=u; l.download='config.json'; document.body.appendChild(l); l.click(); l.remove(); setMsg('Descargado. Súbelo al repositorio como config.json.','ok'); });
+    cp.addEventListener('click',function(){ var o=read(); if(!valid(o)){ setMsg('Revisa los campos marcados.','bad'); return; }
+      (navigator.clipboard?navigator.clipboard.writeText(json()):Promise.reject()).then(function(){ setMsg('Copiado. Pégalo en config.json en GitHub.','ok'); }).catch(function(){ setMsg('No se pudo copiar. Usa "Descargar".','bad'); }); });
+    fetch('config.json',{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; }).catch(function(){ return null; }).then(function(c){ fill(c); $('app').hidden=false; $('bar').hidden=false; });
+    return;
+  }
   var timer=setTimeout(function(){ lock('No se pudo conectar. Recarga la página.'); },10000);
   Promise.all([window.claude.use('db'),window.claude.use('user')]).then(function(r){
     clearTimeout(timer); db=r[0]; var u=r[1];

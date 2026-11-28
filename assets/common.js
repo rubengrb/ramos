@@ -442,7 +442,14 @@ if(ANALYTICS_DOMAIN){ var s=document.createElement('script'); s.defer=true; s.se
     }
   }
   try{ apply(JSON.parse(localStorage.getItem(KEY)||'null')); }catch(e){}
-  if(!(window.claude&&window.claude.use)) return;
+  if(!(window.claude&&window.claude.use)){
+    /* Fuera de Claude (GitHub Pages): la configuración vive en config.json */
+    try{ fetch((EN?'../':'')+'config.json',{cache:'no-cache'}).then(function(r){ return r.ok?r.json():null; }).then(function(c){
+      if(!c||typeof c!=='object') return; apply(c);
+      try{ localStorage.setItem(KEY,JSON.stringify(c)); }catch(e){}
+    }).catch(function(){}); }catch(e){}
+    return;
+  }
   function plain(r){ if(!r) return null; var d=(typeof r.data==='function')?r.data():(r.data!==undefined?r.data:r); if(r.exists===false||(typeof r.exists==='function'&&!r.exists())) return null; return d&&typeof d==='object'?d:null; }
   window.claude.use('db').then(function(db){
     if(!db) return;

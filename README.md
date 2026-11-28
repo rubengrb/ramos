@@ -10,5 +10,8 @@ Sitio estático en español e inglés (`/en/`) para presentar servicios de proce
 ## Publicar
 GitHub Pages desde la rama `main`, carpeta raíz. Al cambiar archivos, sube el número de versión `V` en `sw.js` para que los visitantes reciban lo nuevo.
 
+## Configuración (`config.json`)
+Paleta de color (A–K), WhatsApp y enlace de agenda. Abre `admin.html` en el sitio publicado, elige las opciones, pulsa **Copiar** y pega el resultado en `config.json` (botón *Editar en GitHub*). Al terminar de publicar GitHub Pages, los visitantes ven el cambio al recargar.
+
 ## Nota
-El panel de administración (`admin.html`) está incluido, pero solo se desbloquea dentro del sitio publicado como artefacto de Claude, con tu cuenta. En GitHub Pages muestra un aviso de acceso bloqueado y no cambia nada.
+El panel de administración (`admin.html`) en GitHub Pages funciona en modo archivo (genera `config.json`, no guarda nada por sí solo); dentro del sitio publicado como artefacto de Claude guarda directo con tu cuenta.
