@@ -424,6 +424,7 @@ if(ANALYTICS_DOMAIN){ var s=document.createElement('script'); s.defer=true; s.se
     var i=ok(c.iconStyle,['a','b','c']); if(i){ ICON_STYLE=i.toUpperCase(); R.setAttribute('data-icons',i); }
     var k=ok(c.cardStyle,['a','b','c']); if(k){ CARD_STYLE=k.toUpperCase(); R.setAttribute('data-cards',k); }
     if(typeof c.heroRotate==='boolean') HROT=c.heroRotate;
+    var ht=ok(c.heroTemplate,['a','b','c']); if(ht) R.setAttribute('data-ht',ht);
     var pl=ok(c.palette,['a','b','c','d','e','f','g','h','i','j','k']); if(pl) R.setAttribute('data-palette',pl);
     var hs=ok(c.heroStyle,['a','b']); if(hs){ R.setAttribute('data-hero',hs); heroRot(hs==='b'); var hh=document.querySelector('.herotxt'); if(hh&&hh._rs) hh._rs(); }
     var nv=ok(c.navStyle,['a','b','c']); if(nv){ if(nv==='c'){ R.setAttribute('data-nav','b'); R.setAttribute('data-btn','a'); } else { R.setAttribute('data-nav',nv); R.removeAttribute('data-btn'); } }

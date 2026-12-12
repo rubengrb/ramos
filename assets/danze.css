@@ -156,3 +156,40 @@ html[data-theme=dark] body.dz .btn.ghost{background:rgba(255,255,255,.1)!importa
 html[data-theme=dark] body.dz .dbx.on{background:var(--gold);color:var(--navyd)}
 html[data-theme=dark] body.dz .dpk .dc.f{background:var(--navy)}
 /* === fin paletas === */
+
+/* Plantillas de portada A/B/C (colores atados a la paleta) */
+html:root:root:root:root:root body.dz .dh{--hbg:color-mix(in srgb,var(--gold) 62%,#fff);--hfg:#141414;--hbtn:var(--goldd);--hbtnt:#fff;--hr:12px;margin:10px;border-radius:28px;padding:clamp(36px,6vw,88px) 0;background:var(--hbg);color:var(--hfg)}
+html[data-ht=b]:root:root:root:root body.dz .dh{--hbg:var(--gold);--hfg:#121212;--hbtn:var(--navy);--hbtnt:#fff;--hr:999px}
+html[data-ht=c]:root:root:root:root body.dz .dh{--hbg:var(--navy);--hfg:#fff;--hbtn:var(--gold);--hbtnt:#121212;--hr:14px}
+html:root:root:root:root:root body.dz .dh .ht{display:none}
+html:not([data-ht]):root:root:root:root body.dz .dh .ht-a,html[data-ht=a]:root:root:root:root body.dz .dh .ht-a,html[data-ht=b]:root:root:root:root body.dz .dh .ht-b,html[data-ht=c]:root:root:root:root body.dz .dh .ht-c{display:grid;grid-template-columns:1fr;gap:clamp(28px,4vw,56px);align-items:center;text-align:left}
+html:root:root:root:root:root body.dz .dh h1{color:var(--hfg);font-size:clamp(2.5rem,6.6vw,5.4rem);line-height:1;letter-spacing:-.04em;font-weight:700;margin:0 0 18px;max-width:13ch;text-align:left}
+html:root:root:root:root:root body.dz .dh h1 em{font-style:normal;color:var(--gold)}
+html:root:root:root:root:root body.dz .dh .dk{font-size:.95rem;font-weight:600;margin:0 0 14px;color:var(--hfg)}
+html[data-ht=c]:root:root:root:root body.dz .dh .dk{color:var(--gold)}
+html:root:root:root:root:root body.dz .dh .dkp{display:inline-block;background:#121212;color:var(--gold);padding:6px 14px;border-radius:999px}
+html:root:root:root:root:root body.dz .dh .dlead{font-size:clamp(1.1rem,1.9vw,1.4rem);line-height:1.4;color:var(--hfg);max-width:30ch;margin:0 0 24px;text-align:left}
+html[data-ht=c]:root:root:root:root body.dz .dh .dlead{color:#fff}
+html:root:root:root:root:root body.dz .dh .dacts{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:flex-start;margin:0 0 14px}
+html:root:root:root:root:root body.dz .dh .btn{background:var(--hbtn)!important;color:var(--hbtnt)!important;border:0!important;border-radius:var(--hr)!important;font-weight:700!important;font-size:1.05rem!important;padding:16px 26px!important;box-shadow:none!important}
+html:root:root:root:root:root body.dz .dh .dlink{color:var(--hfg);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+html:root:root:root:root:root body.dz .dh .dtrust{font-size:.9rem;margin:0;color:var(--hfg);text-align:left;max-width:none}
+html:root:root:root:root:root body.dz .dh .dex{font-size:.72rem;font-weight:600;border-radius:999px;padding:3px 10px;background:#fff;color:#141414;display:inline-block}
+html:root:root:root:root:root body.dz .dh .dva{background:var(--hbtn);border-radius:20px;padding:18px 18px 0}
+html:root:root:root:root:root body.dz .dh .dva .dex{margin-bottom:12px}
+html:root:root:root:root:root body.dz .dh .dvin{background:#fff;color:#141414;border-radius:14px 14px 0 0;padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+html:root:root:root:root:root body.dz .dh .dvin b{display:block;font-size:.8rem;color:#5b5b5b;margin-bottom:8px;font-weight:600}
+html:root:root:root:root:root body.dz .dh .dvin i{display:block;font-style:normal;font-size:.9rem;font-weight:600;text-align:center;padding:9px 8px;border-radius:9px;margin-bottom:6px}
+html:root:root:root:root:root body.dz .dh .dvin i.o{border:2px solid var(--goldd);color:var(--goldd)}
+html:root:root:root:root:root body.dz .dh .dvin i.s{background:#141414;color:#fff}
+html:root:root:root:root:root body.dz .dh .dvb{display:flex;flex-wrap:wrap;gap:10px}
+html:root:root:root:root:root body.dz .dh .dvb span{background:#fff;color:#121212;border-radius:999px;padding:10px 18px;font-weight:600;font-size:1rem}
+html:root:root:root:root:root body.dz .dh .dvc{background:#fff;color:#141414;border-radius:20px;padding:20px}
+html:root:root:root:root:root body.dz .dh .dvh{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}
+html:root:root:root:root:root body.dz .dh .dvh b{font-size:.95rem}
+html:root:root:root:root:root body.dz .dh .dvh .dex{background:var(--pale);color:#141414}
+html:root:root:root:root:root body.dz .dh .dvr{display:flex;align-items:center;gap:12px;margin-bottom:12px;font-size:.9rem}
+html:root:root:root:root:root body.dz .dh .dvr u{text-decoration:none;width:52px;flex:none}
+html:root:root:root:root:root body.dz .dh .dvr s{display:block;flex:1;height:12px;border-radius:6px;background:#ececec;text-decoration:none}
+html:root:root:root:root:root body.dz .dh .dvr s s{height:12px;border-radius:6px}
+@media(min-width:900px){html:not([data-ht]):root:root:root:root body.dz .dh .ht-a,html[data-ht=a]:root:root:root:root body.dz .dh .ht-a,html[data-ht=b]:root:root:root:root body.dz .dh .ht-b,html[data-ht=c]:root:root:root:root body.dz .dh .ht-c{grid-template-columns:1.1fr .9fr}}

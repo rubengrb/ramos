@@ -91,7 +91,7 @@ button{font:inherit;font-weight:600;min-height:46px;border-radius:8px;padding:0 
 .lock{text-align:center;padding:40px 10px}
 @media(min-width:640px){.opts{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
-</head>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0B2A4A"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rubén Ramos"></head>
 <body>
 <div class="w">
 <div class="top"><h1>Panel del sitio</h1><a href="index.html">Ver el sitio</a></div>
@@ -100,6 +100,19 @@ button{font:inherit;font-weight:600;min-height:46px;border-radius:8px;padding:0 
 <div id="lock" class="card lock" hidden><h2>Panel solo para ti</h2><p class="note" id="lockmsg" style="margin-top:8px"></p></div>
 
 <div id="app" hidden>
+<div class="card">
+<h2>Plantilla de portada</h2>
+<p class="h">Distribución de lo primero que se ve en el inicio. Los colores siguen la paleta que elijas más abajo.</p>
+<fieldset><legend class="sr" style="position:absolute;left:-9999px">Plantilla de portada</legend>
+<div class="opts">
+<label class="opt"><input type="radio" name="heroTemplate" value="A"><b>A · Claro con ejemplo <span class="tag">Por defecto</span><span class="chk">✓</span></b>
+<div class="pv" style="background:#F4DEB0;color:#141414;padding:10px"><small>Para salud, educación y más</small><div style="font-weight:700;font-size:15px;line-height:1.1;margin:4px 0">Deja de perder horas en papeles y Excel.</div><div style="display:inline-block;background:#8A5A12;color:#fff;border-radius:8px;padding:4px 10px;font-size:11px">Agenda 30 minutos</div></div></label>
+<label class="opt"><input type="radio" name="heroTemplate" value="B"><b>B · Color pleno y WhatsApp<span class="chk">✓</span></b>
+<div class="pv" style="background:#E5B15A;color:#121212;padding:10px"><small>Primera conversación sin costo</small><div style="font-weight:700;font-size:15px;line-height:1.1;margin:4px 0">¿Tu proyecto va tarde? Lo pongo en marcha.</div><div style="display:inline-block;background:#0B2A4A;color:#fff;border-radius:999px;padding:4px 10px;font-size:11px">Escríbeme por WhatsApp</div></div></label>
+<label class="opt"><input type="radio" name="heroTemplate" value="C"><b>C · Oscuro con panel<span class="chk">✓</span></b>
+<div class="pv" style="background:#0B2A4A;color:#fff;padding:10px"><small style="color:#E5B15A">Ingeniero de Sistemas</small><div style="font-weight:700;font-size:15px;line-height:1.1;margin:4px 0">Tu información, <span style="color:#E5B15A">a tiempo</span> para decidir.</div><div style="display:inline-block;background:#E5B15A;color:#121212;border-radius:8px;padding:4px 10px;font-size:11px">Cuéntame tu caso</div></div></label>
+</div></fieldset>
+</div>
 <div class="card">
 <h2>Diseño de cada servicio</h2>
 <p class="h">Cómo se muestra el contraste entre "Hoy" y "Lo que logras".</p>
@@ -228,18 +241,18 @@ button{font:inherit;font-weight:600;min-height:46px;border-radius:8px;padding:0 
 
 <script>
 (function(){
-  var DEF={cardStyle:'A',iconStyle:'A',formStyle:'A',heroStyle:'A',heroRotate:false,palette:'A',navStyle:'C',whatsapp:'51950111159',agenda:'',fontStyle:'A'};
+  var DEF={cardStyle:'A',iconStyle:'A',formStyle:'A',heroTemplate:'A',heroStyle:'A',heroRotate:false,palette:'A',navStyle:'C',whatsapp:'51950111159',agenda:'',fontStyle:'A'};
   var $=function(i){return document.getElementById(i)};
   var db=null,ref=null;
   function lock(t){ $('lockmsg').textContent=t; $('lock').hidden=false; $('app').hidden=true; $('bar').hidden=true; }
   function setMsg(t,c){ var m=$('msg'); m.textContent=t||''; m.className='msg'+(c?' '+c:''); }
   function fill(c){
     c=Object.assign({},DEF,c||{});
-    ['cardStyle','iconStyle','formStyle','heroStyle','palette','navStyle','fontStyle'].forEach(function(n){ var v=String(c[n]||'A').toUpperCase(); var r=document.querySelector('input[name='+n+'][value='+v+']'); if(r) r.checked=true; });
+    ['cardStyle','iconStyle','formStyle','heroTemplate','heroStyle','palette','navStyle','fontStyle'].forEach(function(n){ var v=String(c[n]||'A').toUpperCase(); var r=document.querySelector('input[name='+n+'][value='+v+']'); if(r) r.checked=true; });
     $('heroRotate').checked=c.heroRotate===true; $('wa').value=c.whatsapp||''; $('ag').value=c.agenda||'';
   }
   function read(){
-    var o={}; ['cardStyle','iconStyle','formStyle','heroStyle','palette','navStyle','fontStyle'].forEach(function(n){ var r=document.querySelector('input[name='+n+']:checked'); o[n]=r?r.value:DEF[n]; });
+    var o={}; ['cardStyle','iconStyle','formStyle','heroTemplate','heroStyle','palette','navStyle','fontStyle'].forEach(function(n){ var r=document.querySelector('input[name='+n+']:checked'); o[n]=r?r.value:DEF[n]; });
     o.heroRotate=$('heroRotate').checked; o.whatsapp=$('wa').value.replace(/\D/g,''); o.agenda=$('ag').value.trim(); return o;
   }
   function valid(o){
@@ -286,5 +299,5 @@ button{font:inherit;font-weight:600;min-height:46px;border-radius:8px;padding:0 
   }).catch(function(){ clearTimeout(timer); lock('No se pudo cargar el panel. Recarga la página.'); });
 })();
 </script>
-</body>
+<script>if("serviceWorker"in navigator&&location.protocol.indexOf("http")===0)addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})</script></body>
 </html>
